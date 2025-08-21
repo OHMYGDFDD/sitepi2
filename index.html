@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Energia para Todos - Transforme Energia em Esperança</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+    <!-- Cabeçalho fixo -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="#inicio" class="logo">
+                <span class="logo__icon">⚡</span>
+                Energia para Todos
+            </a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#inicio" class="nav__link">Início</a></li>
+                    <li class="nav__item"><a href="#sobre" class="nav__link">Sobre Nós</a></li>
+                    <li class="nav__item"><a href="#como-funciona" class="nav__link">Como Funciona</a></li>
+                    <li class="nav__item"><a href="#impacto" class="nav__link">Impacto</a></li>
+                    <li class="nav__item"><a href="#contato" class="nav__link">Contato</a></li>
+                </ul>
+            </nav>
+            <button class="nav__toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Seção Hero -->
+        <section class="hero" id="inicio">
+            <div class="hero__background">
+                <div class="hero__gradient"></div>
+                <div class="hero__shapes">
+                    <div class="shape shape--1"></div>
+                    <div class="shape shape--2"></div>
+                    <div class="shape shape--3"></div>
+                    <div class="shape shape--4"></div>
+                    <div class="shape shape--5"></div>
+                </div>
+                <div class="hero__particles" id="particles"></div>
+            </div>
+            <div class="container">
+                <div class="hero__content">
+                    <div class="hero__badge">
+                        <span>🌱 Energia Renovável</span>
+                        <span>🏠 Comunidades Carentes</span>
+                    </div>
+                    <h1 class="hero__title">
+                        <span class="hero__title-line">Transforme</span>
+                        <span class="hero__title-line">Energia em</span>
+                        <span class="hero__title-line hero__title-line--accent">Esperança</span>
+                    </h1>
+                    <p class="hero__subtitle">
+                        Conectamos quem tem excedente de energia solar com comunidades carentes, 
+                        criando uma rede de solidariedade energética que ilumina vidas e transforma realidades.
+                    </p>
+                    <div class="hero__stats">
+                        <div class="hero__stat">
+                            <span class="hero__stat-number">1.2M</span>
+                            <span class="hero__stat-label">kWh Distribuídos</span>
+                        </div>
+                        <div class="hero__stat">
+                            <span class="hero__stat-number">850</span>
+                            <span class="hero__stat-label">Famílias Atendidas</span>
+                        </div>
+                        <div class="hero__stat">
+                            <span class="hero__stat-number">120</span>
+                            <span class="hero__stat-label">Comunidades</span>
+                        </div>
+                    </div>
+                    <div class="hero__actions">
+                        <a href="#contato" class="btn btn--primary">
+                            <span>Doe Energia Agora</span>
+                            <div class="btn__glow"></div>
+                        </a>
+                        <a href="#como-funciona" class="btn btn--secondary">
+                            <span>Saiba Como Funciona</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero__visual">
+                    <div class="hero__image-container">
+                        <img src="assets/image/familia_painel.jpg" alt="Família beneficiada com energia solar" class="hero__image">
+                        <div class="hero__image-overlay">
+                            <div class="energy-flow">
+                                <div class="energy-particle"></div>
+                                <div class="energy-particle"></div>
+                                <div class="energy-particle"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero__scroll">
+                <span>Role para começar sua jornada</span>
+                <div class="hero__scroll-arrow"></div>
+            </div>
+        </section>
+
+        <!-- Seção Missão -->
+        <section class="mission" id="missao">
+            <div class="container">
+                <div class="mission__content">
+                    <div class="mission__text">
+                        <span class="section__label">NOSSA MISSÃO</span>
+                        <h2 class="mission__title">
+                            Democratizamos o acesso à energia limpa, conectando doadores 
+                            com comunidades carentes em uma rede de solidariedade energética.
+                        </h2>
+                        <p class="mission__description">
+                            A energia solar é a fonte renovável que mais cresce no mundo. 
+                            No Brasil, temos um dos maiores potenciais solares do planeta, 
+                            com irradiação superior à de países líderes em energia fotovoltaica.
+                        </p>
+                        <div class="mission__features">
+                            <div class="feature">
+                                <div class="feature__icon">🌍</div>
+                                <h4>Sustentabilidade</h4>
+                                <p>Reduzimos a pegada de carbono</p>
+                            </div>
+                            <div class="feature">
+                                <div class="feature__icon">🤝</div>
+                                <h4>Solidariedade</h4>
+                                <p>Conectamos pessoas e comunidades</p>
+                            </div>
+                            <div class="feature">
+                                <div class="feature__icon">💡</div>
+                                <h4>Inovação</h4>
+                                <p>Tecnologia para o bem social</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mission__visual">
+                        <div class="mission__card">
+                            <div class="card-3d">
+                                <div class="card-3d__face card-3d__face--front">
+                                    <img src="assets/image/painel_solar.jpg" alt="Painéis solares" class="card-3d__image">
+                                    <div class="card-3d__content">
+                                        <h3>Energia Limpa</h3>
+                                        <p>Promovemos o uso de energia renovável</p>
+                                    </div>
+                                </div>
+                                <div class="card-3d__face card-3d__face--back">
+                                    <div class="mission__stats">
+                                        <div class="mission__stat">
+                                            <span>40%</span>
+                                            <small>Redução de CO₂</small>
+                                        </div>
+                                        <div class="mission__stat">
+                                            <span>25 anos</span>
+                                            <small>Vida útil dos painéis</small>
+                                        </div>
+                                        <div class="mission__stat">
+                                            <span>95%</span>
+                                            <small>Economia na conta</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Como Funciona -->
+        <section class="how-it-works" id="como-funciona">
+            <div class="how-it-works__background">
+                <div class="how-it-works__gradient"></div>
+                <div class="floating-elements">
+                    <div class="floating-element floating-element--1"></div>
+                    <div class="floating-element floating-element--2"></div>
+                    <div class="floating-element floating-element--3"></div>
+                </div>
+            </div>
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__label">COMO FUNCIONA</span>
+                    <h2 class="section__title">
+                        Conectamos doadores, calculamos excedentes e 
+                        distribuímos energia para quem precisa.
+                    </h2>
+                    <p class="section__description">
+                        Nossa plataforma utiliza tecnologia IoT e algoritmos inteligentes para 
+                        monitorar a produção de energia solar em tempo real, garantindo máxima 
+                        eficiência na distribuição de energia limpa.
+                    </p>
+                </div>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step__number">01</div>
+                        <div class="step__icon">
+                            <img src="assets/image/cadastro.png" alt="Cadastro">
+                            <div class="step__icon-glow"></div>
+                        </div>
+                        <div class="step__content">
+                            <h3 class="step__title">Cadastro Inteligente</h3>
+                            <p class="step__description">
+                                Doador se cadastra e conecta seu medidor de energia solar 
+                                através de nossa plataforma IoT avançada
+                            </p>
+                            <ul class="step__features">
+                                <li>Cadastro em 3 minutos</li>
+                                <li>Conexão segura e criptografada</li>
+                                <li>Monitoramento em tempo real</li>
+                                <li>Dashboard personalizado</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step__number">02</div>
+                        <div class="step__icon">
+                            <img src="assets/image/calculo.png" alt="Cálculo">
+                            <div class="step__icon-glow"></div>
+                        </div>
+                        <div class="step__content">
+                            <h3 class="step__title">Cálculo Inteligente</h3>
+                            <p class="step__description">
+                                IA calcula automaticamente o excedente de energia disponível 
+                                para doação, otimizando a distribuição
+                            </p>
+                            <ul class="step__features">
+                                <li>Algoritmos de machine learning</li>
+                                <li>Previsão meteorológica integrada</li>
+                                <li>Otimização automática</li>
+                                <li>Relatórios detalhados</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step__number">03</div>
+                        <div class="step__icon">
+                            <img src="assets/image/doacao.png" alt="Doação">
+                            <div class="step__icon-glow"></div>
+                        </div>
+                        <div class="step__content">
+                            <h3 class="step__title">Distribuição Justa</h3>
+                            <p class="step__description">
+                                Energia é distribuída prioritariamente para comunidades 
+                                carentes cadastradas, com total transparência
+                            </p>
+                            <ul class="step__features">
+                                <li>Critérios sociais rigorosos</li>
+                                <li>Distribuição transparente</li>
+                                <li>Impacto medido em tempo real</li>
+                                <li>Feedback das comunidades</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="process-flow">
+                    <div class="flow-line"></div>
+                    <div class="flow-dots">
+                        <div class="flow-dot active"></div>
+                        <div class="flow-dot"></div>
+                        <div class="flow-dot"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Tecnologia -->
+        <section class="technology">
+            <div class="container">
+                <div class="technology__content">
+                    <div class="technology__visual">
+                        <div class="tech-grid">
+                            <div class="tech-card tech-card--iot">
+                                <div class="tech-card__icon">📡</div>
+                                <h4>IoT Avançado</h4>
+                                <p>Sensores inteligentes monitoram produção em tempo real</p>
+                            </div>
+                            <div class="tech-card tech-card--ai">
+                                <div class="tech-card__icon">🤖</div>
+                                <h4>Inteligência Artificial</h4>
+                                <p>IA otimiza distribuição e prevê demanda energética</p>
+                            </div>
+                            <div class="tech-card tech-card--blockchain">
+                                <div class="tech-card__icon">🔗</div>
+                                <h4>Blockchain</h4>
+                                <p>Transparência total nas transações energéticas</p>
+                            </div>
+                            <div class="tech-card tech-card--mobile">
+                                <div class="tech-card__icon">📱</div>
+                                <h4>App Mobile</h4>
+                                <p>Controle total na palma da sua mão</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="technology__text">
+                        <span class="section__label">TECNOLOGIA</span>
+                        <h2 class="technology__title">
+                            Inovação a serviço da 
+                            <span class="highlight">sustentabilidade social</span>
+                        </h2>
+                        <p class="technology__description">
+                            Utilizamos as mais avançadas tecnologias para criar uma plataforma 
+                            que não apenas distribui energia, mas constrói pontes entre pessoas, 
+                            promovendo inclusão energética e desenvolvimento sustentável.
+                        </p>
+                        <div class="technology__metrics">
+                            <div class="metric">
+                                <span class="metric__value">99.9%</span>
+                                <span class="metric__label">Uptime da Plataforma</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric__value">< 1s</span>
+                                <span class="metric__label">Tempo de Resposta</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric__value">256-bit</span>
+                                <span class="metric__label">Criptografia SSL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Impacto -->
+        <section class="impact" id="impacto">
+            <div class="impact__background">
+                <img src="assets/image/placas_solares2.jpg" alt="Campo de energia solar" class="impact__bg-image">
+                <div class="impact__overlay"></div>
+            </div>
+            <div class="container">
+                <div class="impact__content">
+                    <div class="impact__header">
+                        <span class="section__label">NOSSO IMPACTO</span>
+                        <h2 class="impact__title">
+                            Transformando vidas através da 
+                            <span class="highlight">energia solidária</span>
+                        </h2>
+                    </div>
+                    <div class="impact__grid">
+                        <div class="impact__card impact__card--main">
+                            <div class="impact__card-content">
+                                <h3>Comunidades Transformadas</h3>
+                                <p>Cada kWh doado representa esperança, educação e oportunidades para famílias em situação de vulnerabilidade.</p>
+                                <div class="impact__testimonial">
+                                    <blockquote>
+                                        "A energia solar mudou nossa realidade. Agora as crianças podem estudar à noite e nossa pequena padaria funciona até mais tarde."
+                                    </blockquote>
+                                    <cite>- Maria Silva, Comunidade Solar Esperança</cite>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="impact__stats-grid">
+                            <div class="impact__stat">
+                                <div class="impact__stat-icon">⚡</div>
+                                <span class="impact__stat-number">1.2M</span>
+                                <span class="impact__stat-label">kWh Distribuídos</span>
+                                <div class="impact__stat-detail">Equivale a 6 meses de energia para 200 famílias</div>
+                            </div>
+                            <div class="impact__stat">
+                                <div class="impact__stat-icon">🏠</div>
+                                <span class="impact__stat-number">850</span>
+                                <span class="impact__stat-label">Famílias Beneficiadas</span>
+                                <div class="impact__stat-detail">Mais de 3.400 pessoas impactadas diretamente</div>
+                            </div>
+                            <div class="impact__stat">
+                                <div class="impact__stat-icon">🌱</div>
+                                <span class="impact__stat-number">600t</span>
+                                <span class="impact__stat-label">CO₂ Evitado</span>
+                                <div class="impact__stat-detail">Equivale a plantar 2.700 árvores</div>
+                            </div>
+                            <div class="impact__stat">
+                                <div class="impact__stat-icon">🎓</div>
+                                <span class="impact__stat-number">1.200</span>
+                                <span class="impact__stat-label">Crianças Estudando</span>
+                                <div class="impact__stat-detail">Acesso à educação noturna garantido</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Sobre -->
+        <section class="about" id="sobre">
+            <div class="container">
+                <div class="about__content">
+                    <div class="about__text">
+                        <span class="section__label">SOBRE NÓS</span>
+                        <h2 class="about__title">
+                            Energia para Todos é mais que uma ONG, 
+                            é um movimento de transformação social
+                        </h2>
+                        <p class="about__description">
+                            Fundada em 2020, nascemos da convicção de que o acesso à energia limpa 
+                            é um direito fundamental. Conectamos quem tem excedente de energia renovável 
+                            com comunidades carentes, criando uma rede de solidariedade que ilumina vidas.
+                        </p>
+                        <div class="about__benefits">
+                            <h3>Por que Energia Solar?</h3>
+                            <div class="benefits-grid">
+                                <div class="benefit">
+                                    <span class="benefit__icon">💰</span>
+                                    <div>
+                                        <h4>Economia Real</h4>
+                                        <p>Redução de até 95% na conta de luz</p>
+                                    </div>
+                                </div>
+                                <div class="benefit">
+                                    <span class="benefit__icon">♻️</span>
+                                    <div>
+                                        <h4>Zero Poluição</h4>
+                                        <p>Fonte 100% limpa e renovável</p>
+                                    </div>
+                                </div>
+                                <div class="benefit">
+                                    <span class="benefit__icon">🔧</span>
+                                    <div>
+                                        <h4>Baixa Manutenção</h4>
+                                        <p>Durabilidade de 25+ anos</p>
+                                    </div>
+                                </div>
+                                <div class="benefit">
+                                    <span class="benefit__icon">📈</span>
+                                    <div>
+                                        <h4>Valorização</h4>
+                                        <p>Aumenta o valor do imóvel</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about__visual">
+                        <div class="about__image-stack">
+                            <div class="image-card image-card--1">
+                                <img src="assets/image/familia_painel.jpg" alt="Família com energia solar">
+                                <div class="image-card__label">Famílias Beneficiadas</div>
+                            </div>
+                            <div class="image-card image-card--2">
+                                <img src="assets/image/painel_solar.jpg" alt="Instalação de painéis">
+                                <div class="image-card__label">Instalações Realizadas</div>
+                            </div>
+                        </div>
+                        <div class="about__impact-box">
+                            <h4>Impacto Ambiental</h4>
+                            <p>Cada kWh de energia solar evita a emissão de 0,5kg de CO₂ na atmosfera</p>
+                            <div class="impact-visual">
+                                <div class="co2-counter">
+                                    <span class="co2-value">600</span>
+                                    <span class="co2-unit">toneladas de CO₂ evitadas</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Call to Action -->
+        <section class="cta">
+            <div class="cta__background">
+                <div class="cta__gradient"></div>
+                <div class="cta__shapes">
+                    <div class="shape shape--cta-1"></div>
+                    <div class="shape shape--cta-2"></div>
+                    <div class="shape shape--cta-3"></div>
+                </div>
+            </div>
+            <div class="container">
+                <div class="cta__content">
+                    <div class="cta__text">
+                        <h2 class="cta__title">
+                            <span>Você está</span>
+                            <span>pronto para</span>
+                            <span class="highlight">fazer a diferença?</span>
+                        </h2>
+                        <p class="cta__subtitle">
+                            Junte-se a centenas de doadores que já transformam vidas através da energia solidária.
+                        </p>
+                    </div>
+                    <div class="cta__actions">
+                        <a href="#contato" class="btn btn--primary btn--large">
+                            <span>Começar Agora</span>
+                            <div class="btn__glow"></div>
+                        </a>
+                        <div class="cta__social-proof">
+                            <div class="social-proof__avatars">
+                                <div class="avatar"></div>
+                                <div class="avatar"></div>
+                                <div class="avatar"></div>
+                                <div class="avatar"></div>
+                            </div>
+                            <span>+500 doadores ativos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Contato -->
+        <section class="contact" id="contato">
+            <div class="container">
+                <div class="contact__content">
+                    <div class="contact__info">
+                        <span class="section__label">CONTATO</span>
+                        <h2 class="contact__title">
+                            Vamos iluminar o futuro juntos
+                        </h2>
+                        <p class="contact__description">
+                            Entre em contato conosco e descubra como você pode fazer parte 
+                            desta revolução energética que transforma vidas.
+                        </p>
+                        <div class="contact__details">
+                            <div class="contact__item">
+                                <div class="contact__icon">📍</div>
+                                <div>
+                                    <h4>Endereço</h4>
+                                    <p>Rua da Sustentabilidade, 123<br>São Paulo - SP, Brasil</p>
+                                </div>
+                            </div>
+                            <div class="contact__item">
+                                <div class="contact__icon">📧</div>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>contato@energiaparatodos.org</p>
+                                </div>
+                            </div>
+                            <div class="contact__item">
+                                <div class="contact__icon">📱</div>
+                                <div>
+                                    <h4>Telefone</h4>
+                                    <p>+55 (11) 9999-9999</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact__form">
+                        <div class="form-container">
+                            <h3>Fique por Dentro</h3>
+                            <p>Receba atualizações sobre nosso impacto e novas oportunidades de doação.</p>
+                            <form class="form">
+                                <div class="form__group">
+                                    <input type="text" name="name" placeholder="Seu nome" required class="form__input">
+                                    <input type="email" name="email" placeholder="Seu e-mail" required class="form__input">
+                                </div>
+                                <div class="form__group">
+                                    <select name="interest" class="form__select">
+                                        <option value="">Como quer ajudar?</option>
+                                        <option value="doador">Quero ser doador</option>
+                                        <option value="voluntario">Quero ser voluntário</option>
+                                        <option value="parceiro">Quero ser parceiro</option>
+                                        <option value="beneficiario">Preciso de energia</option>
+                                    </select>
+                                </div>
+                                <button type="submit" class="form__button">
+                                    <span>Enviar Mensagem</span>
+                                    <div class="btn__glow"></div>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <div class="footer__logo">
+                        <span class="logo__icon">⚡</span>
+                        Energia para Todos
+                    </div>
+                    <p>Transformando vidas através da energia solidária</p>
+                </div>
+                <div class="footer__links">
+                    <div class="footer__column">
+                        <h4>Sobre</h4>
+                        <ul>
+                            <li><a href="#sobre">Nossa História</a></li>
+                            <li><a href="#impacto">Impacto</a></li>
+                            <li><a href="#como-funciona">Como Funciona</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__column">
+                        <h4>Participe</h4>
+                        <ul>
+                            <li><a href="#contato">Seja Doador</a></li>
+                            <li><a href="#contato">Seja Voluntário</a></li>
+                            <li><a href="#contato">Parcerias</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__column">
+                        <h4>Contato</h4>
+                        <ul>
+                            <li>contato@energiaparatodos.org</li>
+                            <li>+55 (11) 9999-9999</li>
+                            <li>São Paulo - SP</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2024 Energia para Todos. Todos os direitos reservados.</p>
+                <div class="footer__social">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
+
+        <!-- Seção Missão -->
+        <section class="mission" id="missao">
+            <div class="container">
+                <div class="mission__content">
+                    <div class="mission__text">
+                        <span class="section__label">MISSÃO</span>
+                        <h2 class="mission__title">
+                            Estamos aqui para ouvir você! Acreditamos que cada minuto dedicado a 
+                            discutir sua visão de um futuro sustentável é fundamental para o sucesso 
+                            da nossa missão. Somos pacientes, focados e ágeis na transição energética.
+                        </h2>
+                        <p class="mission__description">
+                            A energia solar é a fonte de energia renovável que mais cresce no mundo. 
+                            No Brasil, temos um dos maiores potenciais solares do planeta, com irradiação 
+                            solar superior à de países como Alemanha e Espanha, que são líderes em energia fotovoltaica.
+                        </p>
+                    </div>
+                    <div class="mission__visual">
+                        <div class="mission__card">
+                            <h3>Energia Limpa</h3>
+                            <p>Promovemos o uso de energia renovável para um futuro sustentável</p>
+                            <div class="mission__stats">
+                                <div class="mission__stat">
+                                    <span>40%</span>
+                                    <small>Redução de CO₂</small>
+                                </div>
+                                <div class="mission__stat">
+                                    <span>25 anos</span>
+                                    <small>Vida útil dos painéis</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Como Funciona -->
+        <section class="how-it-works" id="como-funciona">
+            <div class="how-it-works__background">
+                <div class="how-it-works__gradient"></div>
+            </div>
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__label">COMO FUNCIONA</span>
+                    <h2 class="section__title">
+                        Conectamos doadores, calculamos excedentes e 
+                        distribuímos energia para quem precisa.
+                    </h2>
+                    <p class="section__description">
+                        Nossa plataforma utiliza tecnologia IoT e algoritmos inteligentes para 
+                        monitorar a produção de energia solar em tempo real, garantindo máxima 
+                        eficiência na distribuição de energia limpa.
+                    </p>
+                </div>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step__icon">
+                            <img src="assets/image/cadastro.png" alt="Cadastro">
+                        </div>
+                        <div class="step__content">
+                            <h3 class="step__title">Cadastro</h3>
+                            <p class="step__description">
+                                Doador se cadastra e conecta seu medidor de energia solar
+                            </p>
+                            <ul class="step__features">
+                                <li>Cadastro simples</li>
+                                <li>Conexão segura</li>
+                                <li>Monitoramento em tempo real</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step__icon">
+                            <img src="assets/image/calculo.png" alt="Cálculo">
+                        </div>
+                        <div class="step__content">
+                            <h3 class="step__title">Cálculo</h3>
+                            <p class="step__description">
+                                O excedente de energia é calculado e fica disponível na plataforma
+                            </p>
+                            <ul class="step__features">
+                                <li>Algoritmos inteligentes</li>
+                                <li>Cálculo automático</li>
+                                <li>Transparência total</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step__icon">
+                            <img src="assets/image/doacao.png" alt="Doação">
+                        </div>
+                        <div class="step__content">
+                            <h3 class="step__title">Distribuição</h3>
+                            <p class="step__description">
+                                A energia é doada para comunidades cadastradas que mais precisam
+                            </p>
+                            <ul class="step__features">
+                                <li>Distribuição justa</li>
+                                <li>Impacto medido</li>
+                                <li>Relatórios detalhados</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Sobre -->
+        <section class="about" id="sobre">
+            <div class="container">
+                <div class="about__content">
+                    <div class="about__text">
+                        <span class="section__label">SOBRE NÓS</span>
+                        <h2 class="about__title">
+                            A Energia Solidária é uma ONG focada em combater a pobreza energética
+                        </h2>
+                        <p class="about__description">
+                            Conectamos quem tem excedente de energia renovável com quem mais precisa. 
+                            Nossa missão é criar uma rede de solidariedade para levar energia limpa 
+                            e esperança a cada lar brasileiro. A energia solar fotovoltaica é uma das 
+                            tecnologias mais promissoras para democratizar o acesso à energia limpa.
+                        </p>
+                        <div class="about__benefits">
+                            <h3>Benefícios da Energia Solar</h3>
+                            <ul>
+                                <li>Redução de até 95% na conta de luz</li>
+                                <li>Fonte inesgotável e renovável</li>
+                                <li>Zero emissão de gases poluentes</li>
+                                <li>Baixa manutenção e longa durabilidade</li>
+                                <li>Valorização do imóvel</li>
+                            </ul>
+                        </div>
+                        <div class="about__stats">
+                            <div class="stat">
+                                <span class="stat__number">250.000</span>
+                                <span class="stat__label">kWh doados</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat__number">500</span>
+                                <span class="stat__label">Famílias ajudadas</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat__number">50</span>
+                                <span class="stat__label">Comunidades atendidas</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about__visual">
+                        <img src="assets/image/familia_painel.jpg" alt="Família apoiada em uma placa solar" class="about__image">
+                        <div class="about__testimonial">
+                            <blockquote>
+                                "A Energia Solidária mudou a vida da minha família. 
+                                Agora temos luz para estudar e viver com dignidade. 
+                                A energia solar nos trouxe não apenas economia, mas esperança."
+                            </blockquote>
+                            <cite>- Maria Silva, Beneficiária - Comunidade Solar Esperança</cite>
+                        </div>
+                        <div class="about__impact">
+                            <h4>Impacto Ambiental</h4>
+                            <p>Cada kWh de energia solar evita a emissão de 0,5kg de CO₂ na atmosfera</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Portfolio/Trabalhos -->
+        <section class="portfolio">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__label">TRABALHOS RELACIONADOS</span>
+                    <h2 class="portfolio__title">
+                        <span class="portfolio__title-line">NÓS AMAMOS</span>
+                        <span class="portfolio__title-line">O QUE FAZEMOS</span>
+                    </h2>
+                </div>
+                <div class="portfolio__grid">
+                    <div class="portfolio__item">
+                        <img src="assets/image/painel_solar.jpg" alt="Instalação de painéis solares">
+                        <div class="portfolio__item-content">
+                            <h3>Nova Comunidade Conectada</h3>
+                            <p>50 famílias agora têm acesso a energia limpa</p>
+                        </div>
+                    </div>
+                    <div class="portfolio__item">
+                        <img src="assets/image/placas_solares2.jpg" alt="Campo de energia solar">
+                        <div class="portfolio__item-content">
+                            <h3>Parceria Estratégica</h3>
+                            <p>Expandindo nossa rede de doadores</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Call to Action -->
+        <section class="cta">
+            <div class="cta__background">
+                <div class="cta__gradient"></div>
+                <div class="cta__shapes">
+                    <div class="shape shape--4"></div>
+                    <div class="shape shape--5"></div>
+                </div>
+            </div>
+            <div class="container">
+                <div class="cta__content">
+                    <div class="cta__text">
+                        <h2 class="cta__title">
+                            <span>Você está</span>
+                            <span>pronto?</span>
+                        </h2>
+                    </div>
+                    <div class="cta__actions">
+                        <a href="#contato" class="btn btn--primary btn--large">Junte-se a Nós</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Contato -->
+        <section class="contact" id="contato">
+            <div class="container">
+                <div class="contact__content">
+                    <div class="contact__info">
+                        <span class="section__label">CONTATO</span>
+                        <h2 class="contact__title">
+                            Entre em contato - ajude-nos a ajudar você.
+                        </h2>
+                        <div class="contact__details">
+                            <h3>Fale Conosco</h3>
+                            <p>
+                                Energia Solidária<br>
+                                Rua da Sustentabilidade, 123<br>
+                                São Paulo - SP<br>
+                                Brasil
+                            </p>
+                        </div>
+                    </div>
+                    <div class="contact__form">
+                        <h3>Fique por Dentro</h3>
+                        <p>Assine nossa newsletter e receba notícias sobre nosso impacto e eventos.</p>
+                        <form class="form">
+                            <input type="email" name="email" placeholder="Seu e-mail" required class="form__input">
+                            <button type="submit" class="form__button">Assinar</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Energia para Todos. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
+
